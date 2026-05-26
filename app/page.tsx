@@ -25,7 +25,7 @@ export default function Page() {
   };
 
   return (
-    <div className="relative min-h-screen bg-linear-to-br from-white via-gray-50 to-[#F0FDFF] overflow-x-hidden">
+    <div className="relative min-h-screen bg-gradient-to-br from-white via-gray-50 to-[#F0FDFF] overflow-x-hidden">
       {/* Background decorative elements */}
       <div className="fixed top-0 right-0 w-[600px] h-[600px] bg-[#0BC0DF]/5 rounded-full blur-3xl pointer-events-none" />
       <div className="fixed bottom-0 left-0 w-[500px] h-[500px] bg-[#0BC0DF]/3 rounded-full blur-3xl pointer-events-none" />
